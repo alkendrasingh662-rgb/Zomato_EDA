@@ -1,0 +1,501 @@
+restaurant_id,city,cuisine,restaurant_type,has_online_delivery,has_table_booking,votes,cost_for_two,rating
+1,Mumbai,South Indian,Casual Dining,1,1,1224,600.0,4.2
+2,Bangalore,Mughlai,Cafe,1,0,425,1000.0,4.4
+3,Kolkata,Fast Food,Food Court,1,0,1596,200.0,4.0
+4,Chennai,Cafe,Fine Dining,1,1,837,1000.0,5.0
+5,Pune,Pizza,Casual Dining,0,1,1221,300.0,3.4
+6,Hyderabad,Fast Food,Quick Bites,0,0,563,600.0,3.4
+7,Chennai,South Indian,Food Court,0,1,1176,500.0,3.6
+8,Pune,Fast Food,Cafe,1,1,1815,800.0,4.9
+9,Delhi,Italian,Casual Dining,1,1,1697,400.0,4.7
+10,Bangalore,Continental,Food Court,1,1,1230,1200.0,4.4
+11,Delhi,Mughlai,Casual Dining,0,1,1472,800.0,3.5
+12,Jaipur,South Indian,Food Court,1,0,918,600.0,3.9
+13,Jaipur,Fast Food,Casual Dining,1,1,1447,1000.0,3.9
+14,Mumbai,Continental,Bakery,0,1,1455,800.0,4.3
+15,Chennai,Continental,Quick Bites,0,0,1011,,3.4
+16,Kolkata,Fast Food,Quick Bites,0,0,1507,400.0,3.6
+17,Mumbai,Pizza,Casual Dining,0,0,1503,1500.0,3.7
+18,Hyderabad,Italian,Quick Bites,1,1,130,300.0,3.5
+19,Kolkata,Chinese,Delivery,1,1,399,800.0,4.0
+20,Mumbai,Italian,Bakery,0,0,821,2000.0,3.7
+21,Chennai,Fast Food,Quick Bites,1,1,885,200.0,
+22,Delhi,Mughlai,Quick Bites,0,0,1834,800.0,3.4
+23,Kolkata,Chinese,Food Court,0,1,580,,3.8
+24,Jaipur,South Indian,Delivery,1,1,329,600.0,4.1
+25,Jaipur,Italian,Cafe,1,1,1420,200.0,4.3
+26,Bangalore,Fast Food,Quick Bites,1,0,934,200.0,4.2
+27,Kolkata,Italian,Quick Bites,0,0,1716,600.0,3.7
+28,Pune,Chinese,Fine Dining,1,0,1656,1000.0,4.9
+29,Delhi,Biryani,Casual Dining,1,0,1468,1000.0,3.8
+30,Pune,Cafe,Fine Dining,0,1,1232,500.0,4.3
+31,Mumbai,Italian,Quick Bites,1,1,1514,200.0,4.1
+32,Hyderabad,South Indian,Food Court,0,1,837,800.0,3.7
+33,Delhi,South Indian,Casual Dining,0,1,1059,300.0,3.8
+34,Mumbai,North Indian,Cafe,1,1,1416,1200.0,
+35,Mumbai,Italian,Cafe,1,1,1653,1000.0,4.9
+36,Chennai,Cafe,Fine Dining,1,1,1905,800.0,4.5
+37,Delhi,Pizza,Casual Dining,0,1,1462,1500.0,4.3
+38,Chennai,Continental,Cafe,0,0,841,200.0,4.0
+39,Mumbai,Cafe,Cafe,1,0,930,800.0,3.6
+40,Delhi,Continental,Cafe,1,0,1404,400.0,
+41,Bangalore,Continental,Fine Dining,0,1,1372,1200.0,4.3
+42,Pune,Biryani,Fine Dining,1,1,447,400.0,3.9
+43,Delhi,North Indian,Delivery,0,0,1607,800.0,3.5
+44,Hyderabad,Cafe,Quick Bites,1,1,79,1200.0,4.3
+45,Kolkata,Cafe,Delivery,0,1,561,200.0,4.0
+46,Hyderabad,Biryani,Cafe,1,0,1800,400.0,4.3
+47,Delhi,Italian,Casual Dining,0,0,1694,800.0,3.6
+48,Mumbai,Italian,Casual Dining,1,1,1183,500.0,4.3
+49,Kolkata,Italian,Quick Bites,1,0,1458,400.0,3.2
+50,Mumbai,Mughlai,Food Court,0,1,367,300.0,3.2
+51,Kolkata,Continental,Food Court,1,0,452,300.0,2.9
+52,Bangalore,Mughlai,Food Court,1,1,1262,1000.0,4.1
+53,Kolkata,North Indian,Cafe,1,1,1591,600.0,4.1
+54,Pune,Biryani,Quick Bites,1,1,1846,200.0,4.7
+55,Jaipur,Cafe,Casual Dining,1,1,266,400.0,3.0
+56,Delhi,Continental,Quick Bites,1,0,1855,400.0,3.9
+57,Chennai,Mughlai,Quick Bites,0,0,129,300.0,3.4
+58,Bangalore,Mughlai,Casual Dining,0,0,915,500.0,3.6
+59,Bangalore,Fast Food,Casual Dining,0,1,249,400.0,3.9
+60,Hyderabad,Mughlai,Cafe,0,1,546,400.0,3.8
+61,Kolkata,Pizza,Food Court,1,1,1966,800.0,4.4
+62,Jaipur,Cafe,Bakery,0,0,489,300.0,2.8
+63,Chennai,Pizza,Bakery,1,0,126,600.0,3.2
+64,Bangalore,Cafe,Fine Dining,1,0,129,600.0,3.4
+65,Bangalore,Biryani,Quick Bites,0,0,1577,600.0,3.8
+66,Chennai,Cafe,Fine Dining,1,1,174,600.0,4.3
+67,Delhi,Pizza,Food Court,0,0,128,500.0,3.3
+68,Mumbai,Cafe,Casual Dining,1,0,1897,1200.0,4.1
+69,Delhi,Biryani,Quick Bites,0,1,1063,800.0,3.4
+70,Delhi,Biryani,Delivery,1,0,1115,500.0,3.9
+71,Delhi,North Indian,Quick Bites,1,0,650,1000.0,3.8
+72,Delhi,Cafe,Cafe,0,1,1736,600.0,3.8
+73,Mumbai,Fast Food,Cafe,0,0,790,400.0,3.5
+74,Mumbai,Italian,Casual Dining,1,1,205,300.0,3.6
+75,Jaipur,South Indian,Quick Bites,1,1,373,300.0,3.6
+76,Bangalore,Biryani,Quick Bites,1,1,801,1200.0,3.9
+77,Bangalore,Chinese,Casual Dining,1,0,81,800.0,3.7
+78,Hyderabad,Italian,Casual Dining,0,1,63,1500.0,4.2
+79,Delhi,Continental,Delivery,1,0,435,600.0,3.6
+80,Jaipur,Cafe,Quick Bites,0,0,642,500.0,3.5
+81,Pune,Pizza,Cafe,1,0,1528,200.0,4.3
+82,Mumbai,South Indian,Quick Bites,1,1,1941,800.0,4.4
+83,Bangalore,Chinese,Bakery,0,0,113,600.0,3.0
+84,Kolkata,Italian,Quick Bites,0,0,1764,2000.0,4.5
+85,Jaipur,Cafe,Quick Bites,0,1,1012,300.0,3.5
+86,Bangalore,North Indian,Delivery,0,0,1306,500.0,3.8
+87,Hyderabad,Continental,Delivery,1,0,72,600.0,3.7
+88,Mumbai,South Indian,Casual Dining,1,0,1097,600.0,3.2
+89,Jaipur,Fast Food,Delivery,1,0,1193,600.0,3.8
+90,Delhi,North Indian,Cafe,1,0,1517,1000.0,4.5
+91,Jaipur,Chinese,Cafe,0,0,309,300.0,3.5
+92,Hyderabad,South Indian,Casual Dining,1,1,1937,800.0,4.4
+93,Hyderabad,North Indian,Casual Dining,1,0,678,600.0,3.9
+94,Bangalore,Continental,Food Court,1,0,369,1200.0,3.9
+95,Delhi,Fast Food,Cafe,1,1,1882,1000.0,4.9
+96,Mumbai,North Indian,Quick Bites,1,0,825,400.0,3.7
+97,Delhi,Mughlai,Food Court,1,1,1407,400.0,3.8
+98,Mumbai,Fast Food,Food Court,1,0,347,2000.0,3.9
+99,Chennai,Chinese,Casual Dining,0,0,951,500.0,3.7
+100,Delhi,Continental,Fine Dining,0,0,903,1200.0,4.5
+101,Mumbai,Cafe,Casual Dining,0,0,1582,300.0,3.8
+102,Jaipur,Pizza,Food Court,1,0,1382,,4.3
+103,Kolkata,Pizza,Fine Dining,0,0,1444,1000.0,4.5
+104,Kolkata,Pizza,Bakery,1,0,1137,1500.0,4.4
+105,Jaipur,South Indian,Casual Dining,1,0,1591,400.0,
+106,Mumbai,Chinese,Casual Dining,0,0,766,800.0,3.4
+107,Bangalore,Continental,Quick Bites,1,0,1525,500.0,4.2
+108,Chennai,Fast Food,Quick Bites,1,0,345,200.0,3.3
+109,Chennai,South Indian,Casual Dining,0,0,946,800.0,3.6
+110,Mumbai,Chinese,Bakery,0,1,387,800.0,3.7
+111,Pune,Cafe,Casual Dining,0,0,1008,1500.0,4.1
+112,Delhi,Mughlai,Quick Bites,0,1,1561,500.0,4.1
+113,Delhi,Continental,Food Court,1,1,304,300.0,4.1
+114,Bangalore,Pizza,Quick Bites,1,0,143,200.0,3.5
+115,Hyderabad,North Indian,Food Court,1,1,363,500.0,3.7
+116,Hyderabad,Continental,Casual Dining,1,1,840,400.0,3.9
+117,Mumbai,Biryani,Cafe,1,0,1527,,4.2
+118,Kolkata,Chinese,Casual Dining,0,0,1413,400.0,3.1
+119,Delhi,Italian,Casual Dining,1,1,1632,1500.0,4.9
+120,Mumbai,Cafe,Bakery,1,1,1987,1500.0,4.6
+121,Kolkata,Mughlai,Casual Dining,1,0,1308,600.0,3.8
+122,Jaipur,Cafe,Cafe,1,0,1665,1200.0,3.7
+123,Kolkata,Continental,Quick Bites,0,0,487,800.0,3.3
+124,Pune,Italian,Quick Bites,0,0,913,500.0,3.4
+125,Hyderabad,Biryani,Delivery,0,1,1139,300.0,3.5
+126,Bangalore,Fast Food,Casual Dining,1,0,870,500.0,3.6
+127,Mumbai,North Indian,Fine Dining,1,0,143,600.0,3.9
+128,Bangalore,Italian,Bakery,1,1,1000,1200.0,4.1
+129,Delhi,Chinese,Cafe,0,0,439,,3.7
+130,Delhi,Pizza,Bakery,1,0,513,1200.0,3.7
+131,Chennai,Biryani,Casual Dining,1,1,277,,3.8
+132,Bangalore,North Indian,Quick Bites,0,1,1127,300.0,4.1
+133,Mumbai,Mughlai,Quick Bites,0,0,1792,2000.0,4.0
+134,Delhi,Pizza,Food Court,0,0,1878,500.0,3.9
+135,Chennai,Continental,Bakery,1,0,108,400.0,3.6
+136,Mumbai,Italian,Quick Bites,0,0,1242,600.0,3.6
+137,Pune,North Indian,Fine Dining,1,0,1789,,4.4
+138,Bangalore,South Indian,Casual Dining,1,0,1692,600.0,3.8
+139,Bangalore,Fast Food,Cafe,1,0,766,500.0,4.0
+140,Hyderabad,Fast Food,Cafe,1,0,791,500.0,3.9
+141,Pune,Biryani,Bakery,1,0,169,1500.0,4.3
+142,Delhi,Mughlai,Fine Dining,0,0,1003,500.0,4.1
+143,Hyderabad,Biryani,Quick Bites,1,0,1881,300.0,3.6
+144,Hyderabad,South Indian,Casual Dining,0,0,524,500.0,2.9
+145,Delhi,Chinese,Casual Dining,0,0,1312,1200.0,3.9
+146,Kolkata,Mughlai,Casual Dining,0,1,521,300.0,3.4
+147,Pune,Cafe,Quick Bites,1,1,661,300.0,3.8
+148,Hyderabad,Chinese,Delivery,1,1,617,200.0,4.1
+149,Pune,Mughlai,Cafe,0,1,168,200.0,3.7
+150,Kolkata,Mughlai,Cafe,0,0,1914,1000.0,4.4
+151,Chennai,South Indian,Casual Dining,1,0,1687,800.0,4.4
+152,Pune,Continental,Delivery,0,0,68,400.0,2.8
+153,Chennai,South Indian,Food Court,0,1,1119,,3.8
+154,Chennai,Mughlai,Casual Dining,1,1,1145,400.0,3.9
+155,Hyderabad,North Indian,Food Court,1,0,1894,1500.0,4.8
+156,Chennai,Chinese,Cafe,0,0,271,1500.0,3.1
+157,Mumbai,South Indian,Casual Dining,1,0,1850,400.0,3.4
+158,Kolkata,Continental,Cafe,1,0,1713,1000.0,4.6
+159,Kolkata,Italian,Cafe,0,1,1587,1000.0,
+160,Mumbai,Biryani,Casual Dining,1,1,1168,400.0,
+161,Pune,Mughlai,Bakery,1,0,250,300.0,3.3
+162,Mumbai,Cafe,Delivery,1,1,1689,500.0,4.7
+163,Delhi,Italian,Fine Dining,1,1,1786,1000.0,4.6
+164,Chennai,Fast Food,Cafe,1,0,399,1500.0,4.5
+165,Mumbai,Pizza,Quick Bites,0,0,1515,800.0,3.3
+166,Pune,Continental,Fine Dining,1,0,480,1000.0,4.2
+167,Pune,Cafe,Cafe,0,0,1545,,4.1
+168,Bangalore,Pizza,Casual Dining,0,0,981,,3.4
+169,Mumbai,Continental,Cafe,0,0,1212,1000.0,4.5
+170,Delhi,North Indian,Delivery,1,0,1048,400.0,3.7
+171,Hyderabad,Biryani,Cafe,1,0,1965,600.0,4.3
+172,Jaipur,Italian,Casual Dining,0,1,562,1000.0,4.2
+173,Hyderabad,Chinese,Food Court,1,0,1022,200.0,3.6
+174,Delhi,Continental,Casual Dining,0,0,1552,1000.0,4.3
+175,Hyderabad,Chinese,Quick Bites,1,0,1610,300.0,4.5
+176,Bangalore,Biryani,Casual Dining,0,1,1557,500.0,3.7
+177,Chennai,Mughlai,Quick Bites,1,0,887,1000.0,4.5
+178,Mumbai,Fast Food,Food Court,1,0,151,,3.0
+179,Chennai,Italian,Cafe,1,1,670,300.0,4.2
+180,Bangalore,Biryani,Casual Dining,0,1,1332,500.0,3.4
+181,Jaipur,Biryani,Delivery,0,1,624,1200.0,4.2
+182,Delhi,North Indian,Delivery,0,0,1776,200.0,4.0
+183,Hyderabad,Pizza,Delivery,1,0,824,1200.0,4.7
+184,Kolkata,Fast Food,Casual Dining,1,1,868,300.0,4.4
+185,Mumbai,Italian,Cafe,0,1,586,2000.0,4.0
+186,Kolkata,Mughlai,Bakery,1,1,1027,1500.0,4.0
+187,Chennai,Mughlai,Food Court,1,1,699,500.0,4.1
+188,Mumbai,South Indian,Casual Dining,1,0,1790,500.0,4.0
+189,Delhi,Biryani,Casual Dining,1,1,1256,,4.5
+190,Chennai,Continental,Cafe,0,0,1130,600.0,3.1
+191,Mumbai,North Indian,Bakery,0,0,1615,200.0,4.3
+192,Hyderabad,Fast Food,Cafe,1,0,1445,200.0,4.3
+193,Delhi,Mughlai,Cafe,1,0,1986,200.0,4.1
+194,Hyderabad,Italian,Casual Dining,1,0,1244,500.0,4.1
+195,Mumbai,South Indian,Fine Dining,0,0,411,400.0,4.1
+196,Kolkata,Italian,Delivery,0,1,403,600.0,3.6
+197,Jaipur,North Indian,Quick Bites,1,0,1951,2000.0,3.9
+198,Jaipur,Continental,Food Court,1,1,719,400.0,3.8
+199,Chennai,South Indian,Bakery,1,0,708,600.0,4.0
+200,Mumbai,South Indian,Casual Dining,1,0,765,500.0,3.9
+201,Chennai,Pizza,Cafe,1,0,503,1000.0,4.1
+202,Mumbai,Fast Food,Quick Bites,0,0,1782,1200.0,
+203,Mumbai,South Indian,Food Court,0,0,1493,1200.0,4.2
+204,Delhi,Pizza,Cafe,1,0,1719,2000.0,4.8
+205,Bangalore,Pizza,Fine Dining,1,0,1977,200.0,4.4
+206,Chennai,North Indian,Food Court,0,1,978,1000.0,3.8
+207,Chennai,Chinese,Quick Bites,0,0,1759,800.0,3.2
+208,Bangalore,Italian,Bakery,1,1,86,300.0,3.6
+209,Delhi,Continental,Cafe,0,0,608,1500.0,4.2
+210,Jaipur,Cafe,Casual Dining,0,1,1975,300.0,3.9
+211,Bangalore,Italian,Fine Dining,1,1,1715,800.0,4.7
+212,Bangalore,South Indian,Food Court,1,1,1779,300.0,4.6
+213,Mumbai,Continental,Quick Bites,1,0,776,,3.8
+214,Pune,Mughlai,Delivery,0,0,907,800.0,3.6
+215,Chennai,Chinese,Bakery,1,0,369,600.0,3.2
+216,Delhi,Mughlai,Quick Bites,0,1,167,500.0,3.4
+217,Mumbai,Mughlai,Bakery,0,1,1076,400.0,4.2
+218,Chennai,Fast Food,Casual Dining,1,1,515,1000.0,4.2
+219,Hyderabad,Italian,Casual Dining,1,0,1357,300.0,4.5
+220,Delhi,Cafe,Casual Dining,1,1,1868,500.0,4.0
+221,Jaipur,North Indian,Delivery,1,1,120,1200.0,4.1
+222,Mumbai,Cafe,Fine Dining,1,0,945,1000.0,4.4
+223,Bangalore,Mughlai,Casual Dining,0,0,1877,500.0,3.9
+224,Jaipur,South Indian,Quick Bites,1,1,341,,4.1
+225,Bangalore,Chinese,Fine Dining,0,1,885,1000.0,4.5
+226,Hyderabad,Biryani,Casual Dining,0,1,741,1200.0,4.2
+227,Bangalore,Cafe,Delivery,1,0,1892,500.0,4.1
+228,Delhi,Mughlai,Delivery,1,1,844,,3.9
+229,Jaipur,Chinese,Cafe,1,0,151,400.0,3.2
+230,Bangalore,Continental,Bakery,1,0,1603,400.0,4.2
+231,Kolkata,Italian,Quick Bites,1,0,1834,600.0,4.1
+232,Delhi,Pizza,Bakery,1,1,1351,,4.1
+233,Delhi,Fast Food,Fine Dining,1,1,447,600.0,4.2
+234,Mumbai,Chinese,Fine Dining,1,0,841,400.0,4.1
+235,Hyderabad,South Indian,Casual Dining,0,0,1041,400.0,3.4
+236,Delhi,South Indian,Delivery,1,1,947,1200.0,4.1
+237,Kolkata,Chinese,Quick Bites,0,0,1522,500.0,3.7
+238,Bangalore,South Indian,Casual Dining,0,1,1729,200.0,4.1
+239,Jaipur,Italian,Casual Dining,1,0,291,1000.0,3.7
+240,Mumbai,South Indian,Cafe,0,0,724,200.0,3.5
+241,Kolkata,Cafe,Cafe,1,0,1142,800.0,4.0
+242,Chennai,Pizza,Food Court,1,0,484,1000.0,3.9
+243,Chennai,South Indian,Delivery,1,1,26,400.0,3.7
+244,Pune,Pizza,Casual Dining,1,0,1377,,4.4
+245,Chennai,Mughlai,Food Court,0,0,1754,500.0,3.2
+246,Hyderabad,North Indian,Casual Dining,1,1,687,500.0,3.5
+247,Mumbai,Italian,Delivery,1,0,1863,200.0,4.1
+248,Mumbai,North Indian,Delivery,1,0,1594,400.0,3.8
+249,Kolkata,Mughlai,Cafe,1,1,910,1500.0,4.7
+250,Hyderabad,Italian,Food Court,1,1,1838,400.0,4.6
+251,Pune,Chinese,Quick Bites,0,0,324,500.0,3.4
+252,Bangalore,Chinese,Cafe,1,1,130,500.0,3.6
+253,Mumbai,Pizza,Delivery,1,1,281,600.0,4.1
+254,Mumbai,Mughlai,Cafe,0,0,1232,200.0,3.8
+255,Chennai,Pizza,Quick Bites,0,0,198,400.0,2.8
+256,Bangalore,Fast Food,Cafe,1,1,1709,800.0,4.0
+257,Delhi,South Indian,Delivery,1,1,1692,300.0,4.7
+258,Bangalore,Biryani,Quick Bites,1,0,1575,300.0,4.4
+259,Mumbai,Fast Food,Casual Dining,1,1,700,200.0,3.2
+260,Hyderabad,South Indian,Food Court,0,1,1314,500.0,3.4
+261,Delhi,Italian,Delivery,1,0,61,1200.0,4.2
+262,Pune,Pizza,Casual Dining,1,0,1762,200.0,4.0
+263,Delhi,Italian,Casual Dining,0,0,1331,300.0,3.8
+264,Bangalore,Italian,Casual Dining,1,1,1191,400.0,4.0
+265,Mumbai,South Indian,Quick Bites,1,0,23,800.0,3.7
+266,Mumbai,Mughlai,Cafe,1,1,1398,600.0,4.3
+267,Bangalore,South Indian,Food Court,1,1,268,500.0,3.6
+268,Bangalore,Continental,Fine Dining,1,1,798,800.0,4.7
+269,Hyderabad,Chinese,Fine Dining,1,0,117,600.0,4.0
+270,Delhi,Chinese,Quick Bites,0,1,1516,1200.0,4.4
+271,Chennai,Fast Food,Delivery,1,0,1355,1000.0,4.3
+272,Kolkata,Chinese,Cafe,1,1,546,400.0,3.9
+273,Chennai,South Indian,Bakery,1,0,651,400.0,4.2
+274,Mumbai,Cafe,Fine Dining,1,0,583,300.0,4.2
+275,Bangalore,Pizza,Casual Dining,1,1,1093,,3.9
+276,Mumbai,South Indian,Fine Dining,1,0,1320,2000.0,5.0
+277,Delhi,South Indian,Quick Bites,1,0,29,500.0,3.1
+278,Jaipur,Biryani,Fine Dining,1,1,1577,300.0,5.0
+279,Mumbai,Pizza,Casual Dining,1,1,5,800.0,3.6
+280,Bangalore,Continental,Casual Dining,1,1,915,500.0,3.6
+281,Hyderabad,Chinese,Delivery,1,1,1577,300.0,4.7
+282,Chennai,Pizza,Casual Dining,0,0,145,400.0,3.1
+283,Bangalore,Chinese,Delivery,1,0,1772,500.0,4.1
+284,Mumbai,Fast Food,Quick Bites,0,0,652,800.0,3.6
+285,Delhi,Pizza,Fine Dining,1,0,1929,200.0,4.8
+286,Bangalore,Chinese,Fine Dining,0,1,192,400.0,3.9
+287,Mumbai,Continental,Cafe,1,1,1156,500.0,4.1
+288,Delhi,North Indian,Quick Bites,1,0,205,400.0,3.6
+289,Mumbai,Italian,Casual Dining,0,0,1155,600.0,3.4
+290,Mumbai,Italian,Casual Dining,1,1,261,500.0,3.9
+291,Bangalore,Continental,Quick Bites,0,0,1704,400.0,4.2
+292,Mumbai,Biryani,Fine Dining,0,1,551,1500.0,4.5
+293,Hyderabad,North Indian,Bakery,1,0,198,600.0,3.6
+294,Chennai,Fast Food,Delivery,1,1,707,300.0,4.1
+295,Pune,Continental,Food Court,0,0,1132,600.0,3.8
+296,Delhi,Italian,Food Court,1,1,1563,1000.0,4.1
+297,Mumbai,Italian,Fine Dining,1,1,1293,800.0,4.5
+298,Mumbai,Italian,Quick Bites,0,1,806,300.0,4.4
+299,Hyderabad,Mughlai,Bakery,1,1,946,2000.0,4.6
+300,Chennai,Continental,Fine Dining,0,1,1412,500.0,4.1
+301,Mumbai,South Indian,Cafe,0,1,1288,300.0,3.8
+302,Kolkata,Fast Food,Casual Dining,1,0,418,300.0,3.4
+303,Mumbai,Italian,Quick Bites,1,1,1386,200.0,4.4
+304,Bangalore,Chinese,Cafe,1,1,1103,1000.0,5.0
+305,Chennai,Continental,Delivery,1,0,1383,300.0,4.1
+306,Kolkata,Mughlai,Cafe,1,1,1612,300.0,4.4
+307,Chennai,Continental,Quick Bites,1,1,1799,1000.0,4.4
+308,Pune,Fast Food,Bakery,0,1,914,400.0,3.8
+309,Delhi,Mughlai,Casual Dining,1,0,192,200.0,3.3
+310,Pune,Fast Food,Quick Bites,0,0,1713,200.0,3.1
+311,Mumbai,Continental,Casual Dining,1,1,1318,300.0,4.6
+312,Kolkata,South Indian,Food Court,0,1,49,300.0,3.1
+313,Bangalore,Fast Food,Bakery,0,0,1601,600.0,3.6
+314,Pune,Mughlai,Quick Bites,1,1,87,300.0,3.9
+315,Bangalore,Mughlai,Delivery,1,1,1151,300.0,4.5
+316,Hyderabad,Fast Food,Quick Bites,1,0,362,800.0,3.7
+317,Bangalore,Cafe,Bakery,1,1,1556,800.0,3.8
+318,Chennai,Continental,Food Court,0,0,1094,,3.4
+319,Mumbai,Cafe,Delivery,0,0,940,500.0,3.3
+320,Mumbai,Biryani,Casual Dining,0,0,1685,400.0,3.7
+321,Delhi,Continental,Bakery,1,1,379,500.0,4.2
+322,Mumbai,Fast Food,Food Court,1,0,166,500.0,2.8
+323,Kolkata,North Indian,Quick Bites,1,0,1774,400.0,3.9
+324,Delhi,Fast Food,Delivery,0,0,1408,1200.0,3.8
+325,Jaipur,Cafe,Quick Bites,1,0,1684,200.0,3.6
+326,Delhi,South Indian,Delivery,1,1,1386,1000.0,4.6
+327,Mumbai,Fast Food,Casual Dining,1,0,1216,300.0,3.4
+328,Pune,Fast Food,Food Court,1,0,326,1000.0,3.5
+329,Hyderabad,South Indian,Cafe,1,1,454,600.0,4.3
+330,Bangalore,Fast Food,Casual Dining,0,0,1502,1000.0,4.4
+331,Bangalore,Italian,Casual Dining,1,0,1041,200.0,3.8
+332,Chennai,North Indian,Casual Dining,1,0,188,600.0,3.2
+333,Delhi,Chinese,Cafe,0,0,115,500.0,3.2
+334,Jaipur,North Indian,Quick Bites,0,0,1955,800.0,4.1
+335,Jaipur,Fast Food,Cafe,0,0,512,500.0,3.6
+336,Hyderabad,Italian,Quick Bites,0,0,1318,500.0,3.6
+337,Mumbai,Continental,Quick Bites,1,1,299,500.0,3.9
+338,Chennai,Fast Food,Food Court,1,0,1479,400.0,3.9
+339,Mumbai,Cafe,Casual Dining,1,1,908,500.0,4.4
+340,Mumbai,Italian,Bakery,0,1,1243,300.0,3.5
+341,Delhi,South Indian,Delivery,1,0,978,1500.0,3.8
+342,Bangalore,Italian,Fine Dining,1,1,636,800.0,3.9
+343,Kolkata,South Indian,Cafe,0,0,1922,1500.0,4.1
+344,Chennai,Biryani,Delivery,1,1,1595,300.0,3.9
+345,Chennai,Chinese,Casual Dining,1,0,1055,1200.0,4.2
+346,Bangalore,Pizza,Casual Dining,1,0,1658,1000.0,4.3
+347,Delhi,Italian,Casual Dining,1,0,737,800.0,3.4
+348,Delhi,Mughlai,Food Court,0,1,1259,600.0,4.0
+349,Jaipur,Cafe,Casual Dining,1,0,1593,400.0,4.4
+350,Mumbai,Fast Food,Cafe,1,1,1835,1000.0,4.9
+351,Kolkata,Cafe,Bakery,1,0,325,500.0,2.8
+352,Hyderabad,North Indian,Delivery,1,1,917,200.0,4.6
+353,Bangalore,Pizza,Cafe,1,0,1261,400.0,4.3
+354,Chennai,North Indian,Casual Dining,0,1,1698,1500.0,4.8
+355,Bangalore,Biryani,Delivery,0,0,441,1000.0,4.0
+356,Kolkata,Pizza,Cafe,1,0,785,2000.0,4.6
+357,Kolkata,Pizza,Casual Dining,0,0,1561,600.0,3.7
+358,Bangalore,North Indian,Casual Dining,1,0,1431,300.0,3.9
+359,Delhi,South Indian,Bakery,1,1,1081,300.0,4.1
+360,Hyderabad,North Indian,Fine Dining,1,0,1815,300.0,4.2
+361,Kolkata,Cafe,Delivery,1,1,1341,200.0,4.2
+362,Delhi,South Indian,Delivery,1,0,1309,400.0,3.1
+363,Hyderabad,Cafe,Cafe,1,0,730,300.0,3.9
+364,Hyderabad,Biryani,Cafe,1,0,35,500.0,4.1
+365,Chennai,Fast Food,Quick Bites,1,0,341,1500.0,3.9
+366,Mumbai,Continental,Quick Bites,1,1,187,500.0,4.3
+367,Chennai,South Indian,Quick Bites,1,0,1051,1200.0,4.0
+368,Kolkata,Biryani,Food Court,1,0,548,600.0,4.0
+369,Mumbai,Mughlai,Fine Dining,0,1,1474,300.0,4.0
+370,Delhi,Biryani,Delivery,0,1,1102,,4.0
+371,Jaipur,North Indian,Quick Bites,0,0,1038,200.0,3.6
+372,Mumbai,North Indian,Fine Dining,0,0,1512,400.0,4.0
+373,Pune,Continental,Fine Dining,0,1,1484,800.0,3.5
+374,Bangalore,Biryani,Cafe,1,0,1594,200.0,
+375,Delhi,Chinese,Food Court,0,0,1592,300.0,3.7
+376,Kolkata,Fast Food,Casual Dining,0,0,664,400.0,3.6
+377,Bangalore,North Indian,Cafe,1,1,164,2000.0,
+378,Bangalore,Continental,Casual Dining,0,1,1910,1000.0,4.9
+379,Delhi,Fast Food,Quick Bites,1,0,1042,800.0,4.2
+380,Hyderabad,Biryani,Cafe,0,0,1206,300.0,3.6
+381,Mumbai,Biryani,Fine Dining,0,0,416,1000.0,3.9
+382,Bangalore,Pizza,Bakery,1,1,1906,1000.0,4.8
+383,Jaipur,Continental,Fine Dining,1,0,1016,600.0,4.4
+384,Delhi,North Indian,Food Court,1,0,57,2000.0,4.3
+385,Hyderabad,Chinese,Cafe,1,1,412,400.0,4.8
+386,Delhi,Biryani,Fine Dining,1,0,851,1500.0,5.0
+387,Chennai,Chinese,Casual Dining,0,1,1050,1200.0,4.5
+388,Mumbai,Biryani,Quick Bites,0,0,1058,200.0,
+389,Jaipur,North Indian,Quick Bites,1,0,707,500.0,4.1
+390,Bangalore,Fast Food,Cafe,1,0,264,2000.0,
+391,Delhi,Italian,Casual Dining,1,1,1233,300.0,4.0
+392,Mumbai,Fast Food,Casual Dining,1,1,1087,500.0,3.9
+393,Mumbai,Biryani,Quick Bites,1,1,1499,2000.0,4.2
+394,Bangalore,Cafe,Bakery,1,0,780,,
+395,Delhi,Italian,Quick Bites,0,1,1494,300.0,3.4
+396,Pune,Italian,Cafe,1,0,1040,600.0,4.1
+397,Bangalore,Chinese,Casual Dining,1,0,1659,300.0,3.7
+398,Delhi,Continental,Fine Dining,1,1,1955,500.0,4.5
+399,Hyderabad,Chinese,Quick Bites,1,0,1318,200.0,4.1
+400,Chennai,Chinese,Casual Dining,1,0,854,600.0,3.8
+401,Mumbai,Cafe,Cafe,0,0,1788,500.0,4.1
+402,Mumbai,Fast Food,Casual Dining,1,0,358,800.0,4.0
+403,Mumbai,Fast Food,Casual Dining,1,0,1667,600.0,4.3
+404,Chennai,Mughlai,Casual Dining,1,1,1103,500.0,4.5
+405,Hyderabad,Biryani,Casual Dining,0,0,877,800.0,3.5
+406,Bangalore,Cafe,Casual Dining,1,1,1744,300.0,4.7
+407,Pune,Mughlai,Quick Bites,1,1,1589,600.0,4.3
+408,Pune,North Indian,Delivery,0,0,1619,300.0,3.7
+409,Hyderabad,Biryani,Cafe,1,0,1469,1200.0,4.9
+410,Kolkata,Biryani,Cafe,0,0,995,200.0,3.4
+411,Delhi,Pizza,Quick Bites,0,1,1269,500.0,4.4
+412,Mumbai,Pizza,Bakery,1,0,1022,,3.7
+413,Delhi,South Indian,Quick Bites,1,1,1889,500.0,3.9
+414,Mumbai,South Indian,Casual Dining,1,0,1182,200.0,4.1
+415,Bangalore,Chinese,Fine Dining,1,1,1814,600.0,4.5
+416,Kolkata,North Indian,Casual Dining,1,0,1124,,4.4
+417,Mumbai,Italian,Quick Bites,0,0,1754,800.0,3.6
+418,Mumbai,Italian,Cafe,0,1,298,400.0,3.8
+419,Bangalore,Pizza,Delivery,1,1,213,600.0,3.3
+420,Kolkata,Pizza,Cafe,1,0,1371,500.0,4.4
+421,Delhi,Pizza,Food Court,1,1,1116,800.0,3.8
+422,Bangalore,Cafe,Bakery,1,0,822,600.0,4.0
+423,Mumbai,Continental,Casual Dining,0,1,1804,500.0,3.8
+424,Mumbai,South Indian,Quick Bites,1,1,1965,300.0,3.7
+425,Jaipur,Cafe,Quick Bites,0,0,394,200.0,3.4
+426,Jaipur,Fast Food,Quick Bites,1,0,329,300.0,3.6
+427,Mumbai,Italian,Quick Bites,1,0,944,300.0,4.0
+428,Jaipur,Biryani,Bakery,1,0,893,500.0,4.2
+429,Hyderabad,South Indian,Food Court,1,1,1860,600.0,4.8
+430,Kolkata,Mughlai,Fine Dining,0,0,1185,300.0,4.2
+431,Bangalore,Fast Food,Quick Bites,0,0,672,1500.0,3.8
+432,Bangalore,South Indian,Delivery,1,1,1679,200.0,3.8
+433,Bangalore,Cafe,Bakery,1,1,637,1000.0,4.3
+434,Hyderabad,North Indian,Delivery,0,0,581,600.0,
+435,Mumbai,Biryani,Casual Dining,0,0,1647,400.0,3.6
+436,Mumbai,South Indian,Fine Dining,1,0,1687,200.0,4.6
+437,Delhi,Continental,Casual Dining,0,0,141,600.0,3.6
+438,Chennai,Pizza,Quick Bites,1,1,1951,400.0,4.0
+439,Delhi,Pizza,Casual Dining,1,0,1702,1500.0,4.1
+440,Hyderabad,Biryani,Fine Dining,0,1,432,500.0,3.9
+441,Jaipur,Cafe,Fine Dining,0,0,1480,1500.0,4.2
+442,Mumbai,Pizza,Casual Dining,1,1,616,300.0,3.4
+443,Hyderabad,South Indian,Quick Bites,1,1,1878,800.0,4.0
+444,Bangalore,Mughlai,Cafe,1,1,915,600.0,3.8
+445,Kolkata,Italian,Quick Bites,1,0,823,800.0,4.1
+446,Mumbai,Italian,Casual Dining,1,0,145,300.0,4.1
+447,Chennai,Fast Food,Quick Bites,1,0,1111,600.0,3.5
+448,Pune,Chinese,Food Court,1,1,181,500.0,3.9
+449,Jaipur,North Indian,Casual Dining,1,1,202,800.0,
+450,Chennai,Biryani,Casual Dining,0,1,628,400.0,3.1
+451,Bangalore,Fast Food,Quick Bites,1,1,1596,1200.0,4.5
+452,Hyderabad,Chinese,Bakery,1,1,695,200.0,4.7
+453,Kolkata,Cafe,Fine Dining,1,0,1449,1000.0,4.8
+454,Hyderabad,Continental,Fine Dining,1,1,405,1200.0,4.4
+455,Mumbai,Continental,Quick Bites,0,0,1726,1000.0,3.8
+456,Kolkata,North Indian,Cafe,1,0,475,500.0,3.2
+457,Chennai,Pizza,Casual Dining,0,0,222,500.0,3.4
+458,Hyderabad,South Indian,Fine Dining,1,0,1953,2000.0,5.0
+459,Delhi,Fast Food,Bakery,0,0,933,300.0,3.2
+460,Hyderabad,Fast Food,Fine Dining,0,1,1856,500.0,3.8
+461,Bangalore,Biryani,Delivery,0,0,1757,800.0,3.5
+462,Hyderabad,Biryani,Food Court,1,1,636,800.0,4.2
+463,Mumbai,Continental,Casual Dining,1,0,955,300.0,3.7
+464,Hyderabad,Continental,Bakery,1,0,910,600.0,3.5
+465,Jaipur,Mughlai,Casual Dining,1,0,179,1000.0,3.9
+466,Mumbai,Mughlai,Cafe,1,0,27,,3.8
+467,Jaipur,Pizza,Casual Dining,0,1,1753,1200.0,3.8
+468,Bangalore,Mughlai,Casual Dining,1,0,1945,200.0,4.0
+469,Kolkata,South Indian,Quick Bites,0,1,239,400.0,3.3
+470,Pune,South Indian,Quick Bites,1,0,1041,200.0,3.6
+471,Hyderabad,Fast Food,Cafe,0,1,1129,200.0,3.6
+472,Chennai,Italian,Cafe,1,1,933,1200.0,4.8
+473,Kolkata,South Indian,Casual Dining,0,1,1564,400.0,3.7
+474,Bangalore,Chinese,Casual Dining,1,0,1904,500.0,3.5
+475,Delhi,Continental,Cafe,1,0,527,300.0,3.9
+476,Hyderabad,Biryani,Quick Bites,1,0,1813,600.0,4.3
+477,Pune,Mughlai,Food Court,0,1,1480,600.0,3.6
+478,Chennai,Fast Food,Fine Dining,1,0,435,400.0,3.9
+479,Pune,North Indian,Delivery,1,0,797,400.0,3.5
+480,Bangalore,Biryani,Fine Dining,1,1,1634,1200.0,4.8
+481,Pune,Chinese,Quick Bites,1,0,1741,400.0,4.4
+482,Mumbai,Mughlai,Fine Dining,1,1,537,500.0,4.2
+483,Bangalore,Chinese,Quick Bites,1,0,1880,400.0,4.3
+484,Mumbai,Continental,Quick Bites,1,0,983,1000.0,3.8
+485,Delhi,Continental,Food Court,1,1,1751,400.0,4.1
+486,Delhi,Pizza,Quick Bites,1,0,1680,500.0,4.3
+487,Bangalore,Fast Food,Food Court,0,1,1321,400.0,3.6
+488,Chennai,Biryani,Delivery,0,0,814,2000.0,4.0
+489,Bangalore,Cafe,Delivery,1,0,917,400.0,3.6
+490,Bangalore,Cafe,Bakery,1,1,1129,1000.0,4.2
+491,Delhi,Biryani,Quick Bites,1,1,1530,500.0,4.7
+492,Delhi,North Indian,Quick Bites,1,1,1332,,4.0
+493,Delhi,Fast Food,Cafe,0,0,875,1000.0,4.0
+494,Mumbai,Chinese,Quick Bites,0,1,544,400.0,3.7
+495,Hyderabad,North Indian,Fine Dining,1,0,1028,1200.0,4.6
+496,Hyderabad,Italian,Food Court,1,0,1581,1200.0,4.4
+497,Hyderabad,Biryani,Fine Dining,1,1,1383,1000.0,4.8
+498,Bangalore,Chinese,Quick Bites,0,0,1331,200.0,3.2
+499,Delhi,Cafe,Casual Dining,1,1,1524,1000.0,
+500,Kolkata,South Indian,Quick Bites,1,0,1686,500.0,3.8
